@@ -273,15 +273,16 @@ docs: README 업데이트
 
 ### 🗂️ 프로젝트 구조 (프론트 기준)
 
+```bash
 hana-client/
-├── app/ # App Router 기반 페이지
-├── components/ # 도메인별 UI 컴포넌트
-├── components/ui/ # 범용 UI 요소
-├── contexts/ # 글로벌 상태 관리
-├── hooks/ # 커스텀 훅
-├── lib/ # API 요청 및 로직
-├── utils/ # 날짜/토큰 관련 유틸
-├── public/ # 정적 자산
+├── app/
+├── components/
+├── components/ui/
+├── contexts/
+├── hooks/
+├── lib/
+├── utils/
+├── public/
 
 ### 🎨 스타일 가이드
 
