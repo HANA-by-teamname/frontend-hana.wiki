@@ -1,9 +1,6 @@
-### 🏠 1. Home
-
-```md
 # 🏠 HANA 프론트엔드 Wiki
 
-하나뿐인 유학생활을 위한 통합 플랫폼, **HANA**의 프론트엔드 개발 위키입니다.
+하나뿐인 유학생활을 위한 통합 플랫폼, HANA의 프론트엔드 개발 위키입니다.
 
 - 👉 [Getting Started](./Getting-Started)
 - 🔐 [Auth Flow](./Auth-Flow)
@@ -14,13 +11,9 @@
 - 🚀 [Deployment](./Deployment)
 
 > 본 Wiki는 팀원 간 이해 공유와 빠른 온보딩을 돕기 위한 문서입니다.
-```
 
 ---
 
-### 📄 2. Getting Started
-
-````md
 # 🚀 Getting Started
 
 ### 1️⃣ 프로젝트 클론
@@ -58,13 +51,8 @@ NEXT_PUBLIC_GOOGLE_CLIENT_ID=...
 
 > `.env.local`은 커밋 금지 (이미 .gitignore에 포함)
 
-````
-
 ---
 
-### 🔐 3. Auth Flow
-
-```md
 # 🔐 Auth Flow
 
 ### 로그인 흐름 요약
@@ -89,13 +77,9 @@ NEXT_PUBLIC_GOOGLE_CLIENT_ID=...
 | `contexts/AuthContext.tsx`  | 로그인 상태 관리          |
 
 > JWT는 브라우저 `localStorage`에 저장되며, `AuthProvider`를 통해 전역 상태로 관리됩니다.
-````
 
 ---
 
-### 🛠 4. Architecture
-
-```md
 # 🛠 프로젝트 구조
 
 ### 디렉토리 개요
@@ -118,21 +102,18 @@ NEXT_PUBLIC_GOOGLE_CLIENT_ID=...
 - Pretendard 글꼴 사용
 
 > 컴포넌트 이름은 `PascalCase`, 함수/변수는 `camelCase`
-```
 
 ---
 
-### 📦 5. API Contracts
-
-```md
 # 📦 API Contracts
 
 ### 기본 설정
 
 - Axios 사용
 - `lib/apiClient.ts`에서 기본 설정 (BASE_URL, 인터셉터 등)
+: backend-HANA 레파지토리 참고
 
-### 주요 API 예시
+### 주요 API
 
 #### 🔐 로그인
 
@@ -167,13 +148,8 @@ POST /users/signup
 
 > 자세한 스키마는 `lib/api/auth.ts` 참조
 
-````
-
 ---
 
-### 🎨 6. UI Components
-
-```md
 # 🎨 UI Components
 
 ### 구조
@@ -197,13 +173,9 @@ POST /users/signup
 | `profile/ProfileImageUpload.tsx` | 프로필 이미지 업로더         |
 
 > 공통 색상 및 그림자 등은 `tailwind.config.js`에서 커스텀 지정 가능
-````
 
 ---
 
-### 🤝 7. Contributing Guide
-
-````md
 # 🤝 Contributing Guide
 
 ### 브랜치 전략
@@ -227,13 +199,9 @@ docs: README 업데이트
 
 > 자세한 개발 흐름은 [[CONTRIBUTING.md](https://chatgpt.com/blob/main/CONTRIBUTING.md)](../blob/main/CONTRIBUTING.md) 참조
 
-````
 
 ---
 
-### 🚀 8. Deployment
-
-```md
 # 🚀 Deployment (Vercel)
 
 ### 배포 환경
@@ -255,4 +223,3 @@ docs: README 업데이트
 
 - 환경 변수는 Vercel UI에서 관리
 - `vercel.json`은 현 단계에서 따로 사용하지 않음 : 디벨롭 예정
-````
