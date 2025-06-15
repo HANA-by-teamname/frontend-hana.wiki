@@ -283,6 +283,7 @@ hana-client/
 ├── lib/
 ├── utils/
 ├── public/
+```
 
 ### 🎨 스타일 가이드
 
